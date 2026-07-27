@@ -141,18 +141,18 @@
     }
   },
   "devDependencies": {
-    "@anthropic-ai/sdk": "^0.100.0",
-    "@arethetypeswrong/cli": "^0.18.2",
-    "@biomejs/biome": "^2.4.16",
-    "@google/genai": "^2.7.0",
-    "@types/node": "^25.9.1",
-    "@vitest/coverage-v8": "^4.1.7",
-    "openai": "^6.39.1",
-    "publint": "^0.3.21",
+    "@anthropic-ai/sdk": "^0.115.0",
+    "@arethetypeswrong/cli": "^0.18.5",
+    "@biomejs/biome": "^2.5.5",
+    "@google/genai": "^2.13.0",
+    "@types/node": "^25.9.5",
+    "@vitest/coverage-v8": "^4.1.10",
+    "openai": "^6.49.0",
+    "publint": "^0.3.22",
     "tsup": "^8.5.1",
     "typescript": "^6.0.3",
-    "vite": "^8.0.14",
-    "vitest": "^4.1.7"
+    "vite": "^8.1.5",
+    "vitest": "^4.1.10"
   },
   "packageManager": "pnpm@10.34.1",
   "sideEffects": false
